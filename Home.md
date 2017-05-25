@@ -1,5 +1,7 @@
 # TDD
 ---
+[Tests](/madiden/TDD/wiki/tests)
+
 A _software development process_ that relies on the repetition of a _very short development lifecycle_: requirements are turned into very specific test cases, then the software is improved to pass the new tests, only.
 
 ## Red - Green - Refactor
@@ -23,6 +25,5 @@ Clean the code up while maintaining the tests pass.
 - Confidence (It makes changing a functionality easier and on a more confidential way)
 
 
-* [Test](/madiden/TDD/wiki/tests)
 
 
