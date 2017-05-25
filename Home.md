@@ -1,5 +1,5 @@
 # TDD
 ---
-* [Test](/Tests)
+* [Test](/madiden/TDD/wiki/tests)
 
 
