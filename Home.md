@@ -11,6 +11,18 @@ Perform minimum task to make the test. For initial tests, this might even be ret
 ### Refactor
 Clean the code up while maintaining the tests pass.
 
+## Business Benefits of TDD
+- Requirements Verification
+- Regression Catching
+- Lower Maintenance Costs
+
+## Developer Benefits
+- Design-First
+- Avoid over-engineering
+- Momentum (You are also making a progress)
+- Confidence (It makes changing a functionality easier and on a more confidential way)
+
+
 * [Test](/madiden/TDD/wiki/tests)
 
 
