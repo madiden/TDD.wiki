@@ -29,3 +29,7 @@ Considers the unit that is being tested as opaque box. We are not interested in 
 ### White Box Testing
 
 We can treat the inner working without no barrier. We can inject fake dependency for test purposes to stand the test up quickly which makes white box testing very powerful. But the test codes will be brittle with the change of the inner mechanics of the component.
+
+### Testing Quadrants  
+
+
